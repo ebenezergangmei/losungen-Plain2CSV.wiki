@@ -1,0 +1,1 @@
+The LosungenⒸ to [Moravian Church in Germany](https://www.losungen.de/). The English Texts (Losungen) known as "Moravian Daily Texts" or "Moravian Daily Watchwords" is License under [Moravian Church, North America](https://www.moravian.org/) and [Moravian Church, United Kingdom](https://www.moravian.org.uk/)
